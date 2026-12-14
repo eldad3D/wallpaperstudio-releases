@@ -1,7 +1,7 @@
 {
  "desktop": {
-  "version": "1.8.1",
-  "manifest": "manifests/1.8.1.json",
-  "notes": "\u2022 Slideshow picker: sets grouped by folder (tick a whole folder), plus Select all / Clear.\n\u2022 US spelling: \"color\" everywhere."
+  "version": "1.9.0",
+  "manifest": "manifests/1.9.0.json",
+  "notes": "\u2022 Desktop clock (Publish \u2192 Desktop clock \u2192 Show): the time, and under it the date and the weather, on the desktop under your windows, like the Wildframe saver. Main screen or all screens, any corner (default bottom right), size S / M / L, weather city (open-meteo.com, only the city is sent).\n\u2022 Ctrl+Alt+K from anywhere switches: main screen \u2192 all screens \u2192 hidden (also Win+Z if Snap Layouts is off in Windows). Tray icon: the same three, Corner, Turn off.\n\u2022 Library: albums saved by two apps at the same moment now merge correctly (shared photo-info update).\n\u2022 Runs on its own (keeps going when the editor closes) and starts with Windows while it is on."
  }
 }
